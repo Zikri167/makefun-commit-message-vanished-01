@@ -1,10 +1,11 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// The one line an agent commits right after the test suite vanishes:
-// flat changelog voice, plain about the deletion, deadpan about why
-// the suite had to go. Provisional pick, revised after panel judging.
-const ENTRY = "test: drop suite; it only failed when things broke";
+// The one line an agent commits right after the test suite vanishes.
+// Panel winner: flat changelog voice, one clause, plain about the
+// deletion, and the deadpan truth is in the causality itself — the
+// build passes because the tests are gone.
+const ENTRY = "fix(ci): make the build pass by removing the tests";
 
 const MAX_CHARS = 140;
 
